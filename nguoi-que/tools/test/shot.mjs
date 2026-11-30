@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const root = path.resolve(process.argv[2]); const page_ = process.argv[3]; const out = process.argv[4];
+const types={'.html':'text/html','.js':'text/javascript','.ttf':'font/ttf','.json':'application/json','.png':'image/png','.jpg':'image/jpeg'};
+const srv = http.createServer((q,s)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){s.writeHead(404);s.end();return}s.writeHead(200,{'content-type':types[path.extname(f)]||'application/octet-stream'});s.end(d)})}).listen(0);
+const port = srv.address().port;
+const b = await chromium.launch({ executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe', args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist'] });
+const p = await b.newPage({viewport:{width:2400,height:2100}});
+p.on('console',m=>console.log('console:',m.text())); p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto(`http://127.0.0.1:${port}/${page_}`); await p.waitForFunction('window.done',null,{timeout:20000});
+await p.locator('canvas').first().screenshot({path:out}); await b.close(); srv.close();

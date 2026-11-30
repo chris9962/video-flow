@@ -1,0 +1,1246 @@
+{
+ "slug": "thang-may-va-tam-guong",
+ "title": "Khách sạn hết bị than thang máy chậm mà không sửa thang máy",
+ "voice": {
+  "engine": "clone",
+  "voice": "nam-mien-nam-chu-may",
+  "speed": 1.15
+ },
+ "script": [
+  {
+   "beat": 1,
+   "text": "Một khách sạn hết bị than thang máy chậm, mà không sửa cái thang máy nào."
+  },
+  {
+   "beat": 2,
+   "text": "Chuyện là khách sạn của ông Hùng có hai mươi tầng, mà chỉ có hai cái thang máy."
+  },
+  {
+   "beat": 2,
+   "text": "Sáng nào khách cũng đứng chờ dài cổ, rồi kéo nhau xuống quầy lễ tân than phiền."
+  },
+  {
+   "beat": 2,
+   "text": "Ông Hùng gọi thợ tới, thợ báo giá thay thang máy mới: ba tỷ."
+  },
+  {
+   "beat": 3,
+   "text": "Ông ôm đầu. Ba tỷ thì tui bán luôn khách sạn cho rồi!"
+  },
+  {
+   "beat": 4,
+   "text": "Cô Mai, nhân viên mới vào làm, đi một vòng quanh sảnh rồi nói: gắn gương cạnh thang máy."
+  },
+  {
+   "beat": 4,
+   "text": "Gương thì rẻ, nên ông gắn thử hai tấm."
+  },
+  {
+   "beat": 4,
+   "text": "Tuần đó, thang máy vẫn chậm y như cũ. Vậy mà chồng đơn than phiền gần như biến mất."
+  },
+  {
+   "beat": 5,
+   "text": "Vậy sao thang máy không nhanh hơn, mà khách lại hết than?"
+  },
+  {
+   "beat": 5,
+   "text": "Thật ra, khách không ghét chờ. Khách ghét đứng không mà chờ."
+  },
+  {
+   "beat": 5,
+   "text": "Có cái gương, người ta soi tóc, chỉnh áo, liếc người bên cạnh."
+  },
+  {
+   "beat": 5,
+   "text": "Đầu óc có việc để làm, nên một phút chờ trôi qua nhanh hơn hẳn."
+  },
+  {
+   "beat": 6,
+   "text": "Giờ chỉ còn đúng một người than thang máy chậm."
+  },
+  {
+   "beat": 6,
+   "text": "Là ông Hùng. Ông đứng soi gương lâu tới mức lỡ luôn ba chuyến."
+  }
+ ],
+ "world": {
+  "sky": "#e9dcc6",
+  "fogColor": "#e9dcc6",
+  "fogNear": 16,
+  "fogFar": 55,
+  "hemi": 1.15,
+  "hemiSky": "#fff1dc",
+  "hemiGround": "#8a6a4a",
+  "sun": 1.6,
+  "sunColor": "#ffe0b8",
+  "sunDir": [
+   -4,
+   9,
+   6
+  ],
+  "charTint": "#f2ece4",
+  "bloom": 0.3,
+  "vignette": 0.38
+ },
+ "characters": {
+  "teo": {
+   "build": "normal",
+   "outfit": "hoodie",
+   "color": "#e8833a",
+   "color2": "#d23a3a",
+   "hair": "curly",
+   "pos": [
+    -0.9,
+    -2.0
+   ],
+   "expr": "bored"
+  },
+  "bactu": {
+   "build": "short",
+   "outfit": "shirt",
+   "color": "#b5835a",
+   "pattern": "check",
+   "hair": "old",
+   "hairColor": "#d8d8d8",
+   "stubble": true,
+   "pos": [
+    0.25,
+    -1.75
+   ],
+   "expr": "bored"
+  },
+  "co": {
+   "build": "thin",
+   "outfit": "dress",
+   "color": "#e57aa0",
+   "hair": "long",
+   "hairColor": "#2a1a12",
+   "pos": [
+    1.35,
+    -2.1
+   ],
+   "expr": "bored"
+  },
+  "letan": {
+   "build": "normal",
+   "outfit": "vest",
+   "color": "#7a2e3a",
+   "color2": "#d9b44a",
+   "hair": "bun",
+   "hairColor": "#3a2418",
+   "accessory": "lanyard",
+   "pos": [
+    4.4,
+    -2.35
+   ],
+   "expr": "nervous"
+  },
+  "khach": {
+   "build": "fat",
+   "outfit": "polo",
+   "color": "#3c8dbc",
+   "hair": "spiky",
+   "pos": [
+    3.7,
+    -0.9
+   ],
+   "expr": "angry"
+  },
+  "hung": {
+   "build": "fat",
+   "outfit": "suit",
+   "color": "#27406f",
+   "color2": "#c0392b",
+   "pattern": "pinstripe",
+   "hair": "side",
+   "hairColor": "#9a9a9a",
+   "mustache": true,
+   "pos": [
+    20,
+    -1.7
+   ],
+   "expr": "neutral"
+  },
+  "mai": {
+   "build": "thin",
+   "outfit": "shirt",
+   "color": "#5fb3a1",
+   "hair": "bob",
+   "hairColor": "#7a3e1d",
+   "glasses": true,
+   "pos": [
+    23.5,
+    -0.6
+   ],
+   "expr": "neutral"
+  }
+ },
+ "props": [
+  {
+   "type": "backdrop",
+   "kind": "city",
+   "pos": [
+    10,
+    0,
+    -30
+   ],
+   "w": 90
+  },
+  {
+   "type": "room",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "w": 12,
+   "d": 8,
+   "h": 4.2,
+   "floorTex": "checker",
+   "floorColor": "#e8e1d5",
+   "floorColor2": "#5a5560",
+   "wallTex": "panel",
+   "wallColor": "#d9c7a8",
+   "ceiling": true,
+   "ceilColor": "#efe4cf"
+  },
+  {
+   "type": "elevator",
+   "id": "tm1",
+   "pos": [
+    -1.0,
+    0,
+    -3.93
+   ],
+   "floor": "20"
+  },
+  {
+   "type": "elevator",
+   "id": "tm2",
+   "pos": [
+    1.6,
+    0,
+    -3.93
+   ],
+   "floor": "17"
+  },
+  {
+   "type": "mirror",
+   "id": "guong1",
+   "pos": [
+    -2.4,
+    0,
+    -3.92
+   ],
+   "hidden": true
+  },
+  {
+   "type": "mirror",
+   "id": "guong2",
+   "pos": [
+    3.2,
+    0,
+    -3.92
+   ],
+   "hidden": true
+  },
+  {
+   "type": "sign",
+   "text": "KHÁCH SẠN SAO MAI",
+   "pos": [
+    0.3,
+    0,
+    -3.92
+   ],
+   "y": 3.25,
+   "h": 0.32,
+   "bg": "#2d3e50",
+   "fg": "#f5d76e",
+   "glow": 0.3
+  },
+  {
+   "type": "clock",
+   "pos": [
+    -4.6,
+    0,
+    -3.92
+   ],
+   "y": 2.4,
+   "speed": 4
+  },
+  {
+   "type": "counter",
+   "pos": [
+    4.4,
+    0,
+    -1.75
+   ],
+   "w": 2.4,
+   "color": "#7b4a2c"
+  },
+  {
+   "type": "sign",
+   "text": "LỄ TÂN",
+   "pos": [
+    4.4,
+    0,
+    -1.43
+   ],
+   "y": 0.55,
+   "h": 0.22,
+   "bg": "#f5f0e6",
+   "fg": "#7b4a2c"
+  },
+  {
+   "type": "papers",
+   "id": "don",
+   "pos": [
+    3.75,
+    1.0,
+    -1.75
+   ],
+   "n": 18
+  },
+  {
+   "type": "plant",
+   "pos": [
+    -5.2,
+    0,
+    -3.3
+   ],
+   "size": 1.4
+  },
+  {
+   "type": "plant",
+   "pos": [
+    5.5,
+    0,
+    -3.3
+   ],
+   "size": 1.2
+  },
+  {
+   "type": "lamp",
+   "kind": "ceiling",
+   "pos": [
+    -1,
+    0,
+    -1.5
+   ],
+   "y": 4.2,
+   "intensity": 6
+  },
+  {
+   "type": "lamp",
+   "kind": "ceiling",
+   "pos": [
+    3.5,
+    0,
+    -1.0
+   ],
+   "y": 4.2,
+   "intensity": 6
+  },
+  {
+   "type": "fg",
+   "kind": "plant",
+   "pos": [
+    -3.2,
+    0,
+    3.2
+   ],
+   "h": 2.4,
+   "color": "#2c3a2a"
+  },
+  {
+   "type": "bench",
+   "pos": [
+    -4.4,
+    0,
+    -1.2
+   ],
+   "rot": 90,
+   "color": "#8a5a3a"
+  },
+  {
+   "type": "room",
+   "pos": [
+    20,
+    0,
+    0
+   ],
+   "w": 7,
+   "d": 6,
+   "h": 3.2,
+   "floorTex": "wood",
+   "floorColor": "#9a6a42",
+   "wallColor": "#5f7f74",
+   "wallTex": "brick",
+   "wallColor2": "#4b675e",
+   "ceiling": true,
+   "ceilColor": "#e9e2d6"
+  },
+  {
+   "type": "window",
+   "pos": [
+    18.6,
+    0,
+    -2.93
+   ],
+   "w": 1.6,
+   "h": 1.4,
+   "y": 1.1,
+   "glow": "#ffe7c2"
+  },
+  {
+   "type": "desk",
+   "pos": [
+    20,
+    0,
+    -1.0
+   ],
+   "w": 1.8,
+   "color": "#6b4426"
+  },
+  {
+   "type": "sign",
+   "id": "baogia",
+   "text": "BÁO GIÁ\n3 TỶ ĐỒNG",
+   "pos": [
+    21.3,
+    0,
+    -2.93
+   ],
+   "y": 1.55,
+   "h": 0.8,
+   "bg": "#fbfaf5",
+   "fg": "#c0392b",
+   "border": "#2d2d2d",
+   "hidden": true
+  },
+  {
+   "type": "lamp",
+   "kind": "bulb",
+   "pos": [
+    19.4,
+    0.8,
+    -1.0
+   ],
+   "intensity": 3,
+   "color": "#ffd28a"
+  },
+  {
+   "type": "shelf",
+   "pos": [
+    23.0,
+    0,
+    -2.75
+   ],
+   "w": 1.2,
+   "h": 2.0,
+   "goods": [
+    "#c0392b",
+    "#2c3e50",
+    "#f39c12",
+    "#ecf0f1"
+   ],
+   "id": "kesach"
+  },
+  {
+   "type": "plant",
+   "pos": [
+    17.2,
+    0,
+    -2.4
+   ],
+   "size": 1.0
+  }
+ ],
+ "camera": [
+  {
+   "at": 0,
+   "pos": [
+    0.3,
+    1.9,
+    6.5
+   ],
+   "look": [
+    0.2,
+    1.3,
+    -2
+   ],
+   "fov": 40
+  },
+  {
+   "at": 0.05,
+   "dur": 2.2,
+   "frame": {
+    "who": [
+     "teo",
+     "bactu",
+     "co"
+    ],
+    "size": "full",
+    "yaw": -8,
+    "pitch": 6
+   }
+  },
+  {
+   "at": "L1",
+   "dur": 1.4,
+   "frame": {
+    "who": [
+     "teo",
+     "bactu",
+     "co"
+    ],
+    "size": "medium",
+    "yaw": 14
+   },
+   "arc": true
+  },
+  {
+   "at": "L1:hai2",
+   "dur": 0.9,
+   "pos": [
+    -0.6,
+    2.1,
+    -0.9
+   ],
+   "look": [
+    -1.0,
+    2.6,
+    -3.9
+   ],
+   "fov": 40
+  },
+  {
+   "at": "L2:rồi",
+   "dur": 0.8,
+   "frame": {
+    "who": [
+     "khach",
+     "letan"
+    ],
+    "size": "medium",
+    "yaw": -18
+   }
+  },
+  {
+   "at": "L3",
+   "dur": 1.0,
+   "frame": {
+    "who": "hung",
+    "size": "medium",
+    "yaw": 10
+   }
+  },
+  {
+   "at": "L3:báo",
+   "dur": 0.8,
+   "pos": [
+    21.3,
+    1.75,
+    1.6
+   ],
+   "look": [
+    21.3,
+    1.68,
+    -2.9
+   ],
+   "fov": 40
+  },
+  {
+   "at": "L4",
+   "dur": 0.6,
+   "frame": {
+    "who": "hung",
+    "size": "close",
+    "yaw": -6
+   }
+  },
+  {
+   "at": "L5",
+   "dur": 1.2,
+   "frame": {
+    "who": [
+     "hung",
+     "mai"
+    ],
+    "size": "medium",
+    "yaw": 18
+   },
+   "arc": true
+  },
+  {
+   "at": "L5:gắn-0.1",
+   "dur": 0.5,
+   "frame": {
+    "who": "mai",
+    "size": "close",
+    "yaw": -10
+   }
+  },
+  {
+   "at": "L6:gắn",
+   "cut": true,
+   "pos": [
+    -1.5,
+    1.75,
+    0.9
+   ],
+   "look": [
+    -2.2,
+    1.35,
+    -3.9
+   ],
+   "fov": 40
+  },
+  {
+   "at": "L6:hai-0.15",
+   "dur": 0.55,
+   "pos": [
+    2.5,
+    1.75,
+    0.9
+   ],
+   "look": [
+    3.1,
+    1.35,
+    -3.9
+   ],
+   "fov": 40
+  },
+  {
+   "at": "L7",
+   "dur": 1.3,
+   "frame": {
+    "who": [
+     "teo",
+     "bactu",
+     "co"
+    ],
+    "size": "full",
+    "yaw": 0,
+    "pitch": 5
+   }
+  },
+  {
+   "at": "L7:vậy",
+   "dur": 0.9,
+   "frame": {
+    "who": [
+     "khach",
+     "letan"
+    ],
+    "size": "medium",
+    "yaw": -12,
+    "dx": -0.3
+   }
+  },
+  {
+   "at": "L8",
+   "dur": 1.1,
+   "frame": {
+    "who": "bactu",
+    "size": "close",
+    "yaw": 20
+   }
+  },
+  {
+   "at": "L9",
+   "dur": 1.2,
+   "frame": {
+    "who": "teo",
+    "size": "medium",
+    "yaw": -15
+   }
+  },
+  {
+   "at": "L10",
+   "dur": 1.0,
+   "frame": {
+    "who": "teo",
+    "size": "close",
+    "yaw": -25
+   }
+  },
+  {
+   "at": "L10:chỉnh",
+   "dur": 1.0,
+   "frame": {
+    "who": "co",
+    "size": "close",
+    "yaw": 20
+   }
+  },
+  {
+   "at": "L11",
+   "dur": 1.2,
+   "pos": [
+    -0.3,
+    1.75,
+    1.4
+   ],
+   "look": [
+    -0.7,
+    1.35,
+    -3.5
+   ],
+   "fov": 40
+  },
+  {
+   "at": "L12",
+   "dur": 1.6,
+   "frame": {
+    "who": "hung",
+    "size": "medium",
+    "yaw": 0,
+    "dx": 0.35
+   },
+   "arc": true
+  },
+  {
+   "at": "L13:lỡ",
+   "dur": 0.7,
+   "frame": {
+    "who": "hung",
+    "size": "close",
+    "yaw": 0,
+    "dx": 0.12
+   }
+  }
+ ],
+ "events": [
+  {
+   "at": 0.6,
+   "who": "teo",
+   "do": "look",
+   "v": 0.6
+  },
+  {
+   "at": 1.2,
+   "who": "co",
+   "do": "pose",
+   "v": "cross",
+   "side": "both"
+  },
+  {
+   "at": "L0:không",
+   "who": "bactu",
+   "do": "pose",
+   "v": "back",
+   "side": "both"
+  },
+  {
+   "at": "L1:hai2",
+   "id": "tm1",
+   "do": "text",
+   "v": "19"
+  },
+  {
+   "at": "L1:hai2+0.5",
+   "id": "tm1",
+   "do": "text",
+   "v": "18"
+  },
+  {
+   "at": "L1:máy",
+   "id": "tm1",
+   "do": "text",
+   "v": "17"
+  },
+  {
+   "at": "L2",
+   "who": "teo",
+   "do": "expr",
+   "v": "sleepy"
+  },
+  {
+   "at": "L2:dài",
+   "who": "bactu",
+   "do": "expr",
+   "v": "disgust"
+  },
+  {
+   "at": "L2:than-0.3",
+   "who": "khach",
+   "do": "pose",
+   "v": "point"
+  },
+  {
+   "at": "L2:than-0.3",
+   "who": "khach",
+   "do": "talk",
+   "until": "L2.end"
+  },
+  {
+   "at": "L2:than-0.3",
+   "who": "khach",
+   "do": "emote",
+   "v": "anger",
+   "dur": 1.6
+  },
+  {
+   "at": "L2:than",
+   "who": "letan",
+   "do": "pose",
+   "v": "shrug",
+   "side": "both"
+  },
+  {
+   "at": "L3",
+   "who": "hung",
+   "do": "pose",
+   "v": "chin"
+  },
+  {
+   "at": "L3:báo-0.2",
+   "id": "baogia",
+   "do": "pop",
+   "dur": 0.3,
+   "sfx": "pop"
+  },
+  {
+   "at": "L3:ba",
+   "do": "sfx",
+   "v": "bonk",
+   "vol": 2
+  },
+  {
+   "at": "L4",
+   "who": "hung",
+   "do": "expr",
+   "v": "shocked"
+  },
+  {
+   "at": "L4",
+   "who": "hung",
+   "do": "pose",
+   "v": "ear",
+   "side": "both"
+  },
+  {
+   "at": "L4",
+   "who": "hung",
+   "do": "shake",
+   "dur": 0.5,
+   "amp": 0.02
+  },
+  {
+   "at": "L4:ba",
+   "who": "hung",
+   "do": "expr",
+   "v": "angry"
+  },
+  {
+   "at": "L4:ba",
+   "who": "hung",
+   "do": "pose",
+   "v": {
+    "l": "fist",
+    "r": "fist"
+   }
+  },
+  {
+   "at": "L4:ba",
+   "who": "hung",
+   "do": "talk",
+   "until": "L4.end"
+  },
+  {
+   "at": "L4:ba",
+   "do": "camshake",
+   "amp": 0.03,
+   "dur": 0.4
+  },
+  {
+   "at": "L5",
+   "who": "hung",
+   "do": "pose",
+   "v": "down",
+   "side": "both"
+  },
+  {
+   "at": "L5",
+   "who": "hung",
+   "do": "expr",
+   "v": "sad"
+  },
+  {
+   "at": "L5",
+   "who": "mai",
+   "do": "walk",
+   "to": [
+    21.3,
+    -0.6
+   ],
+   "dur": 1.6
+  },
+  {
+   "at": "L5:vòng",
+   "who": "mai",
+   "do": "face",
+   "v": "left"
+  },
+  {
+   "at": "L5:rồi",
+   "who": "mai",
+   "do": "pose",
+   "v": "pointup"
+  },
+  {
+   "at": "L5:gắn",
+   "who": "mai",
+   "do": "expr",
+   "v": "smug"
+  },
+  {
+   "at": "L5:gắn",
+   "who": "mai",
+   "do": "talk",
+   "until": "L5.end"
+  },
+  {
+   "at": "L5:gắn",
+   "who": "hung",
+   "do": "expr",
+   "v": "confused"
+  },
+  {
+   "at": "L6:gắn",
+   "id": "guong1",
+   "do": "pop",
+   "dur": 0.35,
+   "sfx": "pop"
+  },
+  {
+   "at": "L6:hai",
+   "id": "guong2",
+   "do": "pop",
+   "dur": 0.35,
+   "sfx": "pop"
+  },
+  {
+   "at": "L6:gắn",
+   "who": "teo",
+   "do": "expr",
+   "v": "bored"
+  },
+  {
+   "at": "L6:gắn",
+   "who": "bactu",
+   "do": "expr",
+   "v": "bored"
+  },
+  {
+   "at": "L6:gắn",
+   "who": "co",
+   "do": "expr",
+   "v": "bored"
+  },
+  {
+   "at": "L7",
+   "id": "tm1",
+   "do": "text",
+   "v": "16"
+  },
+  {
+   "at": "L7:chậm",
+   "id": "tm1",
+   "do": "text",
+   "v": "15"
+  },
+  {
+   "at": "L7:vậy",
+   "who": "khach",
+   "do": "hide"
+  },
+  {
+   "at": "L7:vậy",
+   "who": "letan",
+   "do": "expr",
+   "v": "happy"
+  },
+  {
+   "at": "L7:vậy",
+   "who": "letan",
+   "do": "pose",
+   "v": "down",
+   "side": "both"
+  },
+  {
+   "at": "L7:chồng",
+   "id": "don",
+   "do": "move",
+   "to": [
+    3.75,
+    0.62,
+    -1.75
+   ],
+   "dur": 1.2
+  },
+  {
+   "at": "L7:biến",
+   "who": "letan",
+   "do": "pose",
+   "v": {
+    "l": "hips",
+    "r": "wave"
+   }
+  },
+  {
+   "at": "L7:biến",
+   "do": "sfx",
+   "v": "ding"
+  },
+  {
+   "at": "L8",
+   "who": "bactu",
+   "do": "expr",
+   "v": "thinking"
+  },
+  {
+   "at": "L8",
+   "who": "bactu",
+   "do": "pose",
+   "v": "chin"
+  },
+  {
+   "at": "L8:than",
+   "who": "bactu",
+   "do": "emote",
+   "v": "?",
+   "dur": 1.3,
+   "sfx": "pop-03"
+  },
+  {
+   "at": "L9",
+   "who": "teo",
+   "do": "walk",
+   "to": [
+    -1.9,
+    -3.0
+   ],
+   "dur": 1.0
+  },
+  {
+   "at": "L9",
+   "who": "bactu",
+   "do": "pose",
+   "v": "down",
+   "side": "both"
+  },
+  {
+   "at": "L9:đứng",
+   "who": "bactu",
+   "do": "expr",
+   "v": "bored"
+  },
+  {
+   "at": "L10",
+   "who": "teo",
+   "do": "face",
+   "v": "left"
+  },
+  {
+   "at": "L10",
+   "who": "teo",
+   "do": "expr",
+   "v": "smug"
+  },
+  {
+   "at": "L10:soi",
+   "who": "teo",
+   "do": "pose",
+   "v": "scratch"
+  },
+  {
+   "at": "L10:chỉnh",
+   "who": "co",
+   "do": "walk",
+   "to": [
+    2.9,
+    -3.0
+   ],
+   "dur": 0.8
+  },
+  {
+   "at": "L10:chỉnh+0.3",
+   "who": "co",
+   "do": "expr",
+   "v": "happy"
+  },
+  {
+   "at": "L10:chỉnh+0.3",
+   "who": "co",
+   "do": "pose",
+   "v": {
+    "l": "hips",
+    "r": "hips"
+   }
+  },
+  {
+   "at": "L10:liếc",
+   "who": "bactu",
+   "do": "look",
+   "v": -0.8
+  },
+  {
+   "at": "L10:liếc",
+   "who": "bactu",
+   "do": "expr",
+   "v": "smug"
+  },
+  {
+   "at": "L11",
+   "who": "teo",
+   "do": "expr",
+   "v": "happy"
+  },
+  {
+   "at": "L11:một",
+   "id": "tm1",
+   "do": "open",
+   "dur": 0.8
+  },
+  {
+   "at": "L11:một",
+   "id": "tm1",
+   "do": "text",
+   "v": "1"
+  },
+  {
+   "at": "L11:một",
+   "do": "sfx",
+   "v": "ding",
+   "vol": -2
+  },
+  {
+   "at": "L12-0.25",
+   "who": "hung",
+   "do": "place",
+   "to": [
+    -3.2,
+    -3.25
+   ]
+  },
+  {
+   "at": "L12-0.25",
+   "who": "hung",
+   "do": "face",
+   "v": "right"
+  },
+  {
+   "at": "L12-0.25",
+   "who": "hung",
+   "do": "expr",
+   "v": "proud"
+  },
+  {
+   "at": "L12-0.25",
+   "who": "hung",
+   "do": "pose",
+   "v": {
+    "l": "hips",
+    "r": "scratch"
+   }
+  },
+  {
+   "at": "L12-0.25",
+   "who": "teo",
+   "do": "hide"
+  },
+  {
+   "at": "L12-0.25",
+   "who": "bactu",
+   "do": "hide"
+  },
+  {
+   "at": "L12-0.25",
+   "who": "co",
+   "do": "hide"
+  },
+  {
+   "at": "L12-0.25",
+   "who": "khach",
+   "do": "hide"
+  },
+  {
+   "at": "L12-0.25",
+   "id": "tm1",
+   "do": "close",
+   "dur": 0.01
+  },
+  {
+   "at": "L12-0.25",
+   "id": "tm1",
+   "do": "text",
+   "v": "1"
+  },
+  {
+   "at": "L12:một",
+   "who": "hung",
+   "do": "emote",
+   "v": "music",
+   "dur": 2
+  },
+  {
+   "at": "L13",
+   "id": "tm1",
+   "do": "open",
+   "dur": 0.5
+  },
+  {
+   "at": "L13",
+   "do": "sfx",
+   "v": "ding",
+   "vol": -3
+  },
+  {
+   "at": "L13:hùng+0.3",
+   "id": "tm1",
+   "do": "close",
+   "dur": 0.6
+  },
+  {
+   "at": "L13:gương",
+   "id": "tm1",
+   "do": "text",
+   "v": "8"
+  },
+  {
+   "at": "L13:tới",
+   "id": "tm1",
+   "do": "text",
+   "v": "15"
+  },
+  {
+   "at": "L13:lỡ",
+   "who": "hung",
+   "do": "expr",
+   "v": "shocked"
+  },
+  {
+   "at": "L13:lỡ",
+   "who": "hung",
+   "do": "pose",
+   "v": "ear",
+   "side": "both"
+  },
+  {
+   "at": "L13:lỡ",
+   "who": "hung",
+   "do": "emote",
+   "v": "!",
+   "dur": 2
+  },
+  {
+   "at": "L13:chuyến",
+   "do": "sfx",
+   "v": "sad-trombone",
+   "vol": 3
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+tools/node_modules/
+tools/test/*.png
+*/audio/
+*/out/
+*/qa/
+*/sheet*.jpg
+_mau/
+_test/

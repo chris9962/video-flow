@@ -26,6 +26,7 @@ Repo chứa toàn bộ công cụ làm video của người dùng: app video-flo
 | Clone giọng, đọc thuyết minh | `voice-clone` | Giọng mẫu: `~/voice-clone/voices/`. Bản đọc trên website: `voice-studio/outputs/`. |
 | Tạo ảnh macro siêu thực của một loài, ảnh minh hoạ cho bài viết về một loài | `animal-macro-photo` | `dong-vat/<tên không dấu>/anh-macro/` |
 | Nhờ Muse (muse.ai) tạo video 10 giây có tiếng, hoặc tạo ảnh | `muse-ai` | Thư mục của video đang làm |
+| Video hoạt hình người que 2D trong cảnh 3D kể chuyện lạ có twist (Shorts 9:16) | `nguoi-que-3d` | `nguoi-que/<tên không dấu>/` (hướng dẫn `nguoi-que/MAU-VIDEO.md`, `KICH-BAN.md`, `PHONG-CACH.md`) |
 
 `app/skills/fashion-tryon-video` là skill cũ, dùng browser-pilot của hermes. Claude Code không nạp skill này.
 

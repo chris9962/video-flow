@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:NQSub;src:url(fonts/BeVietnamPro-ExtraBold.ttf)}
+body{margin:0;background:#c9b9a6}canvas{display:block}</style></head><body><canvas id="c" width="2400" height="2100"></canvas>
+<script type="module">
+import {Character,CW,CH} from './character.js';
+const cs=[
+ {build:'normal',outfit:'hoodie',color:'#e8833a',color2:'#d23a3a',hair:'curly'},
+ {build:'fat',outfit:'suit',color:'#2c4a8c',color2:'#c0392b',hair:'side',hairColor:'#9a9a9a',mustache:true,pattern:'pinstripe'},
+ {build:'thin',outfit:'uniform',color:'#8fb8e6',hat:'police',hatColor:'#24407a',hair:'short',stubble:true},
+ {build:'normal',outfit:'labcoat',color2:'#3aa39a',hair:'bob',hairColor:'#7a3e1d',glasses:true},
+ {build:'tall',outfit:'shirt',color:'#8d5fd3',pattern:'check',hair:'spiky'},
+ {build:'kid',outfit:'tshirt',color:'#3cb371',hair:'bun',hairColor:'#2a1a12'},
+];
+const ex=['neutral','smug','bored','happy','surprised','angry','laugh','sad','nervous','shocked','thinking','wince'];
+const poses=[['down','down'],['hips','wave'],['down','phone'],['down','point'],['shrug','shrug'],['ear','ear'],['down','chin'],['cross','cross'],['down','hold'],['up','up'],['down','scratch'],['back','fist']];
+const main=document.getElementById('c').getContext('2d');
+const tmp=document.createElement('canvas');tmp.width=CW;tmp.height=CH;const t=tmp.getContext('2d');
+await document.fonts.load('40px NQSub');
+for(let r=0;r<2;r++)for(let i=0;i<6;i++){const k=r*6+i;const ch=new Character(cs[i],i+1);
+ ch.draw(t,{expr:ex[k],armL:poses[k][0],armR:poses[k][1],mouth:k==0?0.7:0,hold:k==8?'cup':null,emote:k==9?'!':null,walk:k==4?0.5:0});
+ main.drawImage(tmp,i*400-56,r*1050,512,1024);
+ main.font='28px sans-serif';main.fillText(ex[k]+' / '+poses[k].join(','),i*400+40,r*1050+1040);}
+window.done=true;
+</script></body></html>
